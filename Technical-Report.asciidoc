@@ -41,7 +41,7 @@ Israel Martinez, israelma@uw.edu
 <Q3: What is the best month to rent an apartment (1bedroom, 2bedroom, studio) in Seattle based on the data collected between 2015-2019?>
 
 ### **3.0 The data set(s)**
-Both of our data set was created by Apartment List and it was created in order to provide price transparency to America’s 110 million renters to help them make the best possible decisions in choosing a place to call home. I had access on their "data" page on Apartment List Rentonomics. Each locations represents an "observation" and the variables that each observation have are location type, state, bedroom size, and the price in each month from January, 2014 to October, 2019. The original city data sets we are using have 3376 rows and 74 columns but we created a sub-set and only focused on 5 major cities in the U.S. The data set represents mean value of rent for certain type of house.  
+Both of our data set was created by Apartment List and it was created in order to provide price transparency to America’s 110 million renters to help them make the best possible decisions in choosing a place to call home. I had access on their "data" page on Apartment List Rentonomics. Each location represents an "observation" and the variables that each observation have are location type, state, bedroom size, and the price in each month from January, 2014 to October, 2019. The original city data sets we are using have 3376 rows and 74 columns but we created a sub-set and only focused on 5 major cities in the U.S. The data set represents mean value of rent for certain type of house.  
 
 * Strengths: Our data set is clean and organized already, all the prices are rounded up integers and it's the mean price for each month for certain place and we don't have any missing values. According to the Envisioning Cards, it is important to evaluate user experience of values and I think this data set did a great job on this.
 
@@ -60,7 +60,7 @@ The first visualization we intend to include is a US map which each marker on th
 
 
 ### **6.0 Conclusion**
-(1) Strengths: We have clear graph to answer our research question.
+(1) Strengths: We have a clear graph to answer our research question.
   Weaknesses: We should start working on the project and assign the works earlier.    
 (2) We have learned to think more critically and learned data visualization, data wrangling and shiny app from this project.     
 (3) In the future, Jin will still work on the shiny app, Israel will do the data wrangling for visualization for 5 major cities in the US and Jisu will use data visualization to present the graph. Jennifer will do the US map data visualization.      
@@ -90,7 +90,7 @@ The Data Dictionary for Seattle Monthly Rent Analysis:
 | Variable Name | Description     | Data Type    | Measurement Type|
 | ------------- |:---------------:|--------------|-----------------|
 | Bedroom_size    |The size of bedrooms which can be studio, 1br, 2br, 3br, or 4br| Character| The size of bedroom|
-|Price_20XX_XX|The rounded up mean price in certain month of certain year(2014-2019)|Integer|Dollar value|
+|Price_20XX_XX|The rounded up mean price in a certain month of the certain year(2014-2019)|Integer|Dollar value|
 
 ### **Appendix 2: Reflections**
 * Jisu Kim:
@@ -106,4 +106,4 @@ The Data Dictionary for Seattle Monthly Rent Analysis:
 
 
 ### **Appendix 3: Use of Envisioning Cards**
-We used Envisioning Cards as a references to our project. We were able to reflect our Strengths and Weaknesses based on the information on the Envisioning Cards.
+We used Envisioning Cards as references to our project. We were able to reflect our Strengths and Weaknesses based on the information on the Envisioning Cards.
