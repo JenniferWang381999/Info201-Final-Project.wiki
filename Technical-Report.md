@@ -106,4 +106,4 @@ The Data Dictionary for Seattle Monthly Rent Analysis:
 
 
 ### **Appendix 3: Use of Envisioning Cards**
-We used Envisioning Cards as a references to our project. We were able to reflect our Strengths and Weaknesses based on the information on the Envisioning Cards.
+We used Envisioning Cards as references to our project. We were able to reflect our Strengths and Weaknesses based on the information on the Envisioning Cards.
