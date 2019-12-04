@@ -1,2 +1,2 @@
 Welcome to the Info201-Final-Project wiki!
-Link to the ShinyApp is here : https://rentanalysisinfo201.shinyapps.io/info201-final-project/
+Link to the ShinyApp is here : https://info201analysis.shinyapps.io/info201-final-project/
